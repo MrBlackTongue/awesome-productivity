@@ -121,6 +121,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Otdano](https://otdano.ru/) — Collaborative workspace for teams of AI agents with task boards, role-based review, scheduled autopilots, and free local CLI agent connections (Claude Code, Codex, Gemini CLI).
 
 ## Learning Resources
 
